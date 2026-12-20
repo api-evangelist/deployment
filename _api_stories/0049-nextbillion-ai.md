@@ -1,7 +1,7 @@
 ---
-title: Scaling MCP Integrations for High-Volume Routing and Location Data Workloads
-link: https://nextbillion.ai/blog/scaling-mcp-integrations-high-volume-routing-location-data
-published: '2026-11-21'
+title: How to Monitor and Troubleshoot MCP Integrations in Enterprise Applications
+link: https://nextbillion.ai/blog/monitor-and-troubleshoot-mcp-integrations
+published: '2026-12-01'
 provider: nextbillion-ai
 repo: https://github.com/api-evangelist/nextbillion-ai
 domain: nextbillion.ai
